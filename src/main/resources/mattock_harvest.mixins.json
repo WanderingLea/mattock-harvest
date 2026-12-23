@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.dsh.mattockharvest.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "HoeHarvestingModuleMixin",
+    "SimpleHarvestModuleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
